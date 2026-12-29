@@ -7,16 +7,14 @@ I build AI agents. Founder of [Offstage Labs](https://offstagelabs.com).
 **What I'm up to**
 
 - Building [Offstage Labs](https://offstagelabs.com): AI teammates that do real work inside companies
-- Running an agent factory where agents do the sales work, a judge scores every draft, and the agents learn from rejections
-- Researching agent evals, and how agents can improve from feedback without retraining
+- Researching how to simulate societies: cities full of LLM agents with their own routines, friendships and plans, where social behaviour emerges and can be measured
 
-**What I'm digging these days**
+**Research I'm digging into**
 
-- Human data and RL environments for real-world AI
-- Forecasting and calibration with LLMs
-- How AI search chooses which companies to recommend (AEO)
-- MCP, and tools built for agents to use
-- Interactive generative video
+- **Simulating societies:** agent-based worlds built from LLM agents, and how close they come to how real people actually behave
+- **RL environments:** turning social settings like making plans, meeting people and keeping commitments into environments with rewards that agents can be trained and evaluated in
+- **Sim-to-real:** whether what agents learn in a simulated society carries over to real life, and how to check it against real data gathered with consent (Wingit is our real-world side)
+- **Evals:** measuring whether simulated people are believable, varied and consistent, not just fluent
 
 **Projects**
 
