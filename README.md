@@ -4,6 +4,20 @@ I build AI agents. Founder of [Offstage Labs](https://offstagelabs.com).
 
 [Website](https://offstagelabs.com) · [LinkedIn](https://www.linkedin.com/in/malav399)
 
+**What I'm up to**
+
+- Building [Offstage Labs](https://offstagelabs.com): AI teammates that do real work inside companies
+- Running an agent factory where agents do the sales work, a judge scores every draft, and the agents learn from rejections
+- Researching agent evals, and how agents can improve from feedback without retraining
+
+**What I'm digging these days**
+
+- Human data and RL environments for real-world AI
+- Forecasting and calibration with LLMs
+- How AI search chooses which companies to recommend (AEO)
+- MCP, and tools built for agents to use
+- Interactive generative video
+
 **Projects**
 
 - [Belief Agent](https://github.com/malav23/belief-agent-kalshi): forecasts prediction markets from the news and grades itself
