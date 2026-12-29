@@ -13,7 +13,7 @@ I build AI agents. Founder of [Offstage Labs](https://offstagelabs.com).
 
 - **Simulating societies:** agent-based worlds built from LLM agents, and how close they come to how real people actually behave
 - **RL environments:** turning social settings like making plans, meeting people and keeping commitments into environments with rewards that agents can be trained and evaluated in
-- **Sim-to-real:** whether what agents learn in a simulated society carries over to real life, and how to check it against real data gathered with consent (Wingit is our real-world side)
+- **Sim-to-real:** whether what agents learn in a simulated society carries over to real life, and how to check it against real data gathered with consent
 - **Evals:** measuring whether simulated people are believable, varied and consistent, not just fluent
 
 **Projects**
